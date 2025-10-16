@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BasketballUI.ScheduleManagerPage"
+             Title="ScheduleManagerPage">
+    <ScrollView>
+        <VerticalStackLayout
+            x:Name="ScheduleManagerPageLayout"
+            Padding="30,0"
+            Spacing="25">
+            <Label 
+                Text="Schedule Management"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="AddGameButton"
+                Text="Add Game" 
+                Clicked="AddGameButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ViewScheduleButton"
+                Text="View Schedule" 
+                Clicked="ViewScheduleButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="EditGameButton"
+                Text="Edit Game" 
+                Clicked="EditGameButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="DeleteGameButton"
+                Text="Delete Game" 
+                Clicked="DeleteGameButton_Clicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

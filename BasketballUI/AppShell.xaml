@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BasketballUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BasketballUI"
+    Shell.FlyoutBehavior="Disabled"
+    Title="BasketballUI">
+
+    <TabBar>
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+            
+        <ShellContent
+            Title="Team Manager"
+            ContentTemplate="{DataTemplate local:TeamManagerPage}"
+            Route="TeamManagerPage" />
+
+        <ShellContent
+            Title="Schedule Manager"
+            ContentTemplate="{DataTemplate local:ScheduleManagerPage}"
+            Route="ScheduleManagerPage" />
+
+        <ShellContent
+            Title="Live Scoring"
+            ContentTemplate="{DataTemplate local:LiveScoringPage}"
+            Route="LiveScoringPage" />
+
+        <ShellContent
+            Title="Live Viewing"
+            ContentTemplate="{DataTemplate local:LiveViewingPage}"
+            Route="LiveViewingPage" />
+
+        <ShellContent
+            Title="View Stats"
+            ContentTemplate="{DataTemplate local:StatsViewingPage}"
+            Route="StatsViewingPage" />
+
+    </TabBar>
+
+</Shell>

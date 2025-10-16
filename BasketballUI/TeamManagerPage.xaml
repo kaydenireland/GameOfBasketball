@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BasketballUI.TeamManagerPage"
+             Title="TeamManagerPage">
+    <ScrollView>
+        <VerticalStackLayout
+            x:Name="TeamManagerPageLayout"
+            Padding="30,0"
+            Spacing="25">
+            <Label 
+                Text="Team and Player Management"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+
+            <Button
+                x:Name="AddTeamButton"
+                Text="Add Team" 
+                Clicked="AddTeamButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ViewTeamButton"
+                Text="View Teams" 
+                Clicked="ViewTeamButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="EditTeamButton"
+                Text="Edit Team" 
+                Clicked="EditTeamButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="DeleteTeamButton"
+                Text="Delete Team" 
+                Clicked="DeleteTeamButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="AddPlayerButton"
+                Text="Add Player" 
+                Clicked="AddPlayerButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ViewPlayerButton"
+                Text="View Player" 
+                Clicked="ViewPlayerButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="EditPlayerButton"
+                Text="Edit Player" 
+                Clicked="EditPlayerButton_Clicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="DeletePlayerButton"
+                Text="Delete Player" 
+                Clicked="DeletePlayerButton_Clicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
